@@ -63,7 +63,7 @@ function buildRentalTerms(overageRatePerHour) {
     `Rental charges are applicable for a maximum usage period of 4 hours only. Any additional usage beyond the specified duration will be charged at ₹${overageRatePerHour} per hour per equipment.`,
     'Late Return / Delay: Extra charges may apply if the equipment is retained beyond the agreed rental time.',
     'Power Requirement: Customer must ensure proper electricity and power backup availability at the venue.',
-    'Cancellation Policy: Last-minute cancellation after booking confirmation or dispatch may attract rental charges, as the equipment slot is reserved and other bookings may be declined.'
+    'Cancellation & Booking Advance Refund Policy: Advance payments made towards booking confirmation are strictly non-refundable in case of cancellation by the customer, as the equipment and booking slot are reserved exclusively for the confirmed booking. Last-minute cancellations after booking confirmation or dispatch may also attract applicable rental charges, as the reserved equipment slot cannot be offered to other customers.'
   ];
 }
 const RENTAL_TERMS = {
