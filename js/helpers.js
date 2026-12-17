@@ -61,9 +61,9 @@ function buildRentalTerms(overageRatePerHour) {
     'Equipment Responsibility: Any electrical, physical, liquid, accidental, or mishandling damage to the rented equipment during the rental period shall be chargeable to the customer.',
     'Transportation & Installation: Transportation and installation charges are extra unless explicitly mentioned in the invoice.',
     `Rental charges are applicable for a maximum usage period of 4 hours only. Any additional usage beyond the specified duration will be charged at ₹${overageRatePerHour} per hour per equipment.`,
-    'Late Return / Delay: Extra charges may apply if the equipment is retained beyond the agreed rental time.',
+    'Late Return / Delay: Extra charges will be applied if the equipment is retained beyond the agreed rental time.',
     'Power Requirement: Customer must ensure proper electricity and power backup availability at the venue.',
-    'Cancellation & Booking Advance Refund Policy: Advance payments made towards booking confirmation are strictly non-refundable in case of cancellation by the customer, as the equipment and booking slot are reserved exclusively for the confirmed booking. Last-minute cancellations after booking confirmation or dispatch may also attract applicable rental charges, as the reserved equipment slot cannot be offered to other customers.'
+    'Cancellation & Booking Advance Refund Policy: Advance payments made towards booking confirmation are strictly non-refundable in case of cancellation by the customer, as the equipment and booking slot are reserved exclusively for the confirmed booking. Last-minute cancellations after booking confirmation or dispatch will attract applicable rental charges, as the reserved equipment slot cannot be offered to other customers.'
   ];
 }
 const RENTAL_TERMS = {
